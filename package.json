@@ -16,7 +16,7 @@
 		"pnpm:resolve": "node scripts/resolve-pnpm-version.mjs"
 	},
 	"dependencies": {
-		"@hookform/resolvers": "7.0.7",
+		"@hookform/resolvers": "7.0.8",
 		"@navikt/aksel-icons": "8.23.0",
 		"@navikt/ds-css": "8.23.0",
 		"@navikt/ds-react": "8.23.0",
@@ -40,7 +40,7 @@
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.0",
 		"husky": "9.1.7",
-		"lint-staged": "17.6.1",
+		"lint-staged": "17.6.2",
 		"msw": "3.0.7",
 		"stylelint": "17.16.0",
 		"stylelint-config-standard": "40.0.0",
