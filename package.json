@@ -16,7 +16,7 @@
 		"pnpm:resolve": "node scripts/resolve-pnpm-version.mjs"
 	},
 	"dependencies": {
-		"@hookform/resolvers": "7.0.10",
+		"@hookform/resolvers": "7.0.12",
 		"@navikt/aksel-icons": "8.23.2",
 		"@navikt/ds-css": "8.23.2",
 		"@navikt/ds-react": "8.23.2",
@@ -24,7 +24,7 @@
 		"dayjs": "1.11.23",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"react-hook-form": "7.92.0",
+		"react-hook-form": "7.93.0",
 		"react-router": "8.5.3",
 		"swr": "2.5.1",
 		"zod": "4.6.7",
@@ -40,12 +40,12 @@
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.1",
 		"husky": "9.1.7",
-		"lint-staged": "17.6.3",
-		"msw": "3.0.8",
+		"lint-staged": "17.7.0",
+		"msw": "3.0.10",
 		"stylelint": "17.16.0",
 		"stylelint-config-standard": "40.0.0",
 		"typescript": "7.0.2",
-		"vite": "8.4.1",
+		"vite": "8.4.2",
 		"vite-plugin-css-injected-by-js": "5.0.3"
 	},
 	"msw": {
