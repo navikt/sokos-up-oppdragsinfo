@@ -10,8 +10,8 @@ updates:
     registries: "*"
     schedule:
       interval: "weekly"
-      day: "tuesday"
-      time: "09:00"
+      day: "monday"
+      time: "06:00"
       timezone: "Europe/Oslo"
     cooldown:
       default-days: 7
@@ -38,8 +38,8 @@ updates:
     directory: "/server"
     schedule:
       interval: "weekly"
-      day: "tuesday"
-      time: "09:00"
+      day: "monday"
+      time: "06:00"
       timezone: "Europe/Oslo"
     groups:
       minor-and-patch:
@@ -53,8 +53,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-      day: "tuesday"
-      time: "09:00"
+      day: "monday"
+      time: "06:00"
       timezone: "Europe/Oslo"
     groups:
       github:
