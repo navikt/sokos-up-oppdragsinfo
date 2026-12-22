@@ -16,7 +16,7 @@
 		"pnpm:resolve": "node scripts/resolve-pnpm-version.mjs"
 	},
 	"dependencies": {
-		"@hookform/resolvers": "7.0.13",
+		"@hookform/resolvers": "7.0.20",
 		"@navikt/aksel-icons": "8.24.0",
 		"@navikt/ds-css": "8.24.0",
 		"@navikt/ds-react": "8.24.0",
@@ -32,20 +32,20 @@
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "4.14.1",
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"@navikt/aksel-stylelint": "8.24.0",
 		"@playwright/test": "1.66.0",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"@vitejs/plugin-react": "6.3.1",
 		"husky": "9.1.7",
 		"lint-staged": "17.7.0",
-		"msw": "3.0.10",
+		"msw": "3.0.11",
 		"stylelint": "17.16.0",
 		"stylelint-config-standard": "40.0.0",
 		"typescript": "7.0.2",
-		"vite": "8.4.2",
+		"vite": "8.4.3",
 		"vite-plugin-css-injected-by-js": "5.0.3"
 	},
 	"msw": {
